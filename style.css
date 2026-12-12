@@ -21,7 +21,7 @@ body {
 
 button {
     font-family: "Times New Roman", serif;
-    /* margin-left: -20px; */
+    margin-left: -20px;
     font-size: 20px;
     padding: 10px 20px;
     cursor: pointer;
