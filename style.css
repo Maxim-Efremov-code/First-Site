@@ -12,7 +12,7 @@ body {
 
 #text {
     font-size: 48px;
-    margin-left: -20px;
+    margin-left: -10px;
     font-family: "Times New Roman", serif;
     color: black;
     text-align: center;
@@ -21,7 +21,7 @@ body {
 
 button {
     font-family: "Times New Roman", serif;
-    margin-left: -40px;
+    margin-left: -20px;
     font-size: 20px;
     padding: 10px 20px;
     cursor: pointer;
