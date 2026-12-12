@@ -1,0 +1,35 @@
+body {
+    font-family: "Times New Roman", serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+    height: 100vh;
+    gap: 30px;
+    margin: 0;
+    background: #88c2e4;
+}
+
+#text {
+    font-size: 48px;
+    margin-left: -20px;
+    font-family: "Times New Roman", serif;
+    color: black;
+    text-align: center;
+    min-height: 60px;
+}
+
+button {
+    font-family: "Times New Roman", serif;
+    margin-left: -40px;
+    font-size: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: 1px solid black;
+    border-radius: 8px;
+    background-color: white;
+}
+
+button:hover {
+    background: #eeeeee;
+}
